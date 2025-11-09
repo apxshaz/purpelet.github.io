@@ -13,7 +13,7 @@ const rarityColors = {
   Legendary: 'border-yellow-500 bg-yellow-500/10'
 };
 
-const Bazaar Page = () => {
+const BazaarPage = () => {
   const { user, token, updateUserCurrency, fetchUserProfile } = useAuth();
   const navigate = useNavigate();
   const [listings, setListings] = useState([]);
