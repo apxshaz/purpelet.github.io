@@ -6,9 +6,12 @@ import ProtectedRoute from './components/ProtectedRoute';
 
 // Pages
 import LoginPage from './pages/LoginPage';
-import DashboardPage from './pages/DashboardPage';
-import PacksPage from './pages/PacksPage';
+import DashboardPageNew from './pages/DashboardPageNew';
+import PackSelectionPage from './pages/PackSelectionPage';
 import InventoryPage from './pages/InventoryPage';
+import BazaarPage from './pages/BazaarPage';
+import TradingPage from './pages/TradingPage';
+import ProfilePage from './pages/ProfilePage';
 
 function App() {
   return (
@@ -20,7 +23,7 @@ function App() {
             path="/dashboard" 
             element={
               <ProtectedRoute>
-                <DashboardPage />
+                <DashboardPageNew />
               </ProtectedRoute>
             } 
           />
@@ -28,7 +31,7 @@ function App() {
             path="/packs" 
             element={
               <ProtectedRoute>
-                <PacksPage />
+                <PackSelectionPage />
               </ProtectedRoute>
             } 
           />
@@ -37,6 +40,30 @@ function App() {
             element={
               <ProtectedRoute>
                 <InventoryPage />
+              </ProtectedRoute>
+            } 
+          />
+          <Route 
+            path="/bazaar" 
+            element={
+              <ProtectedRoute>
+                <BazaarPage />
+              </ProtectedRoute>
+            } 
+          />
+          <Route 
+            path="/trading" 
+            element={
+              <ProtectedRoute>
+                <TradingPage />
+              </ProtectedRoute>
+            } 
+          />
+          <Route 
+            path="/profile" 
+            element={
+              <ProtectedRoute>
+                <ProfilePage />
               </ProtectedRoute>
             } 
           />
