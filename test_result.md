@@ -319,6 +319,7 @@ metadata:
 test_plan:
   current_focus:
     - "All backend APIs tested and verified working"
+    - "All frontend components tested and verified working"
   stuck_tasks: []
   test_all: true
   test_priority: "sequential"
